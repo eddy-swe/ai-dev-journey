@@ -1,0 +1,27 @@
+[
+    {
+        "name": "John Doe",
+        "age": 23,
+        "course": "SWE"
+    },
+    {
+        "name": "Mary Smith",
+        "age": 44,
+        "course": "Computer Science"
+    },
+    {
+        "name": "Potter Sapina",
+        "age": 88,
+        "course": "BBIT"
+    },
+    {
+        "name": "Fola Oyademi",
+        "age": 43,
+        "course": "Cullinary Arts"
+    },
+    {
+        "name": "Venom",
+        "age": 69,
+        "course": "Magic Arts"
+    }
+]
